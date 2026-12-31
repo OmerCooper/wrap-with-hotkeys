@@ -372,7 +372,7 @@ class IconSuggestModal extends FuzzySuggestModal {
 			{ kind: "none", label: "No icon" },
 			{ kind: "text", label: "Custom text icon..." },
 			{ kind: "svg", label: "Custom SVG icon..." },
-			...getIconIds().map((id) => ({ kind: "lucide", id, label: id })),
+			...getIconIds().map((id) => ({ kind: "builtin", id, label: id })),
 		];
 	}
 
@@ -388,7 +388,7 @@ class IconSuggestModal extends FuzzySuggestModal {
 		const item = value.item ?? value;
 		el.addClass("wwh-icon-suggestion");
 		const iconEl = el.createSpan({ cls: "wwh-icon-suggestion-glyph" });
-		const iconName = item.kind === "lucide" ? item.id : item.kind === "text" ? "type" : item.kind === "svg" ? "code-xml" : "circle-off";
+		const iconName = item.kind === "builtin" ? item.id : item.kind === "text" ? "type" : item.kind === "svg" ? "code-xml" : "circle-off";
 		if (getIcon(iconName)) setIcon(iconEl, iconName);
 		else iconEl.setText(item.kind === "none" ? "—" : item.kind === "text" ? "T" : "<>");
 		el.createSpan({ cls: "wwh-icon-suggestion-label", text: item.label || "" });
@@ -396,7 +396,7 @@ class IconSuggestModal extends FuzzySuggestModal {
 
 	onChooseItem(item) {
 		if (item.kind === "none") return this.onChoose(null);
-		if (item.kind === "lucide") {
+		if (item.kind === "builtin") {
 			const current = normalizeIcon(this.wrapper.icon);
 			if (current && current.id === item.id) return this.onChoose(current);
 			return this.onChoose({ id: item.id });
