@@ -1,7 +1,7 @@
 const { Plugin, PluginSettingTab, Setting, Modal, Notice, Platform, FuzzySuggestModal, setIcon, addIcon, removeIcon, getIconIds, getIcon } = require("obsidian");
 
 const DEFAULT_SETTINGS = {
-	wrappers: [{ id: "underline", name: "Underline", startTag: "<u>", endTag: "</u>", icon: null }],
+	wrappers: [{ id: "underline", name: "Underline", startTag: "<u>", endTag: "</u>", icon: { id: "lucide-underline" } }],
 };
 const MODIFIER_KEYS = ["Control", "Shift", "Alt", "Meta"];
 const OLD_PLUGIN_ID = "obsidian-wrap-with-shortcuts";
