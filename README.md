@@ -2,6 +2,7 @@
 
 An Obsidian plugin that wraps the selected text in tags you define, such as `<mark>…</mark>`,
 `<u>…</u>` or `<sub>…</sub>`, each with its own hotkey. Press the hotkey again to unwrap.
+Each wrapper can also have an icon (including custom text/SVG icons) for use in toolbars.
 
 Inspired by [Wrap with shortcuts](https://github.com/manic/obsidian-wrap-with-shortcuts). The
 difference is that you set each wrapper's hotkey in the same dialog where you create it, and
@@ -20,6 +21,7 @@ Open **Settings → Wrap with Hotkeys** and click **+**. In the dialog:
 |---|---|
 | **Name** | Shown in the command palette as "Toggle *name*" |
 | **Start tag** / **End tag** | Text put before and after the selection. One of them may be empty, e.g. a start tag of `- [I]` only |
+| **Icon** | Optional. Choose a built-in Obsidian icon or a custom text/SVG icon (with an editable `wwh-*` ID) |
 | **Hotkey** | Click it, then press a key combination such as `Ctrl+Shift+H`. **Esc** cancels, **Backspace** removes it. If another command already uses the combination, the dialog tells you which one |
 
 The dialog shows a preview of the wrapped text. Click **Save**, then select text in a note and
