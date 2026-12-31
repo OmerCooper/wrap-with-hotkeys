@@ -28,3 +28,60 @@
 	border-radius: var(--radius-s);
 	white-space: pre-wrap;
 }
+
+.wwh-icon-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-width: 120px;
+}
+
+.wwh-icon-button-glyph svg {
+	width: 18px;
+	height: 18px;
+}
+
+.wwh-icon-button-glyph,
+.wwh-icon-suggestion-glyph,
+.wwh-icon-label {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 18px;
+	height: 18px;
+	color: var(--text-muted);
+}
+
+.wwh-icon-label {
+	margin-right: 8px;
+}
+
+.wwh-icon-prefix {
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+	margin-right: 6px;
+	align-self: center;
+}
+
+.wwh-icon-suggestion {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.wwh-icon-input,
+.wwh-icon-textarea {
+	width: 100%;
+}
+
+.wwh-icon-textarea {
+	min-height: 120px;
+	font-family: var(--font-monospace);
+}
+
+.wwh-muted {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
